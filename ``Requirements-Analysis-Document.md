@@ -1,10 +1,10 @@
 # Software Requirements
 
-> Project Name: Dragon Archiver
+Project Name: Dragon Archiver
 
-> Company: WizWorks Inc
+Company: WizWorks Inc
 
-> Created By: Ian Pike and WizWorks Team
+Created By: Ian Pike and WizWorks Team
 
 
 ## 1. Introduction
